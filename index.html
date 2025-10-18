@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Sécurité informatique de base</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f4f4;
+            color: #2c3e50;
+            margin: 40px;
+        }
+        h1{
+            color: #fdcb6e;
+            text-align: center;
+        }
+         h2 {
+            color: #d63031;
+        }
+        .section {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid #d63031;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        ul {
+            margin-left: 20px;
+        }
+        .alert {
+            background-color: #ffeaa7;
+            padding: 10px;
+            border-left: 5px solid #fdcb6e;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+         h1{
+          text-align: center;
+         }   
+    button.show-button {
+      margin-top: 10px;
+      background-color: #2980b9;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    button.show-button:hover {
+      background-color: #21618c;
+    }
+    .correction {
+      display: none;
+      margin-top: 15px;
+      background-color: #d6eaf8;
+      border-left: 5px solid #2980b9;
+      padding: 12px;
+      border-radius: 4px;
+    }
+    .filigrane {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5rem;
+  color: #ffb6c1; /* rose clair */
+  opacity: 0.15;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+    </style>
+    <script>
+    function toggleCorrection(id) {
+      const c = document.getElementById(id);
+      c.style.display = c.style.display === 'none' ? 'block' : 'none';
+    }
+    
+  </script>
+</head>
+<body>
+      <div class="filigrane">Hamdaoui Fethia</div>
+
+     <h4>Professeur: Hamdaoui Fethia</h4>
+    <h1>🧩 Sécurité de base et bonnes pratiques
+</h1>
+
+    <div class="section">
+        <h2>1. Pourquoi la sécurité informatique est-elle importante ?</h2>
+        L’ordinateur contient souvent des <strong>informations personnelles</strong> (photos, mots de passe, documents) ou <strong>scolaires</strong> (travaux, cours, exposés). Il est donc essentiel de les protéger contre plusieurs dangers :</p>
+
+    <ul>
+      <li>
+        <strong>Les virus et logiciels malveillants (malwares) :</strong><br>
+        Ce sont des programmes dangereux qui peuvent endommager le système, voler des données ou bloquer l'accès à l'ordinateur.
+      </li>
+
+      <li>
+        <strong>Le piratage :</strong><br>
+        Des personnes malintentionnées peuvent voler des mots de passe ou accéder à des fichiers sans autorisation.
+      </li>
+
+      <li>
+        <strong>La perte ou la suppression accidentelle de fichiers :</strong><br>
+        Un fichier important peut être effacé par erreur, ou perdu à cause d’un problème technique (panne, disque dur défaillant).
+      </li>
+    </ul>
+
+    </div>
+
+    <div class="section">
+        <h2>2. Protéger l’accès à son ordinateur</h2>
+        <p>Pour éviter que d’autres personnes accèdent à vos fichiers ou données personnelles, il est important de sécuriser l’accès à votre ordinateur.</p>
+
+    <ul>
+      <li>
+        <strong>Utiliser un mot de passe fort :</strong><br>
+        Le mot de passe doit contenir au moins 8 caractères, avec un mélange de <strong>lettres majuscules et minuscules</strong>, de <strong>chiffres</strong> et de <strong>symboles</strong> (ex : <code>@, #, %, !</code>). Exemple : <code>MaS3cur!té2025</code>
+      </li>
+
+      <li>
+        <strong>Ne jamais partager son mot de passe :</strong><br>
+        Même avec un ami ! Le mot de passe est personnel et confidentiel. Le partager augmente les risques de piratage ou de mauvaise utilisation.
+      </li>
+
+      <li>
+        <strong>Verrouiller sa session :</strong><br>
+        Lorsque vous vous éloignez de l’ordinateur (même quelques minutes), verrouillez votre session avec <strong>Windows + L</strong> (sous Windows).
+
+
+       
+    </div>
+
+    <div class="section">
+        <h2>3. Se protéger des virus</h2>
+         <p>Les virus informatiques sont des programmes malveillants qui peuvent endommager l’ordinateur, voler des données ou bloquer l’accès aux fichiers. Voici comment s’en protéger :</p>
+
+    <ul>
+      <li>
+        <strong>Installer un antivirus à jour :</strong><br>
+        Un antivirus détecte et bloque les logiciels malveillants. Il doit être mis à jour régulièrement pour reconnaître les nouvelles menaces.
+      </li>
+
+      <li>
+        <strong>Ne pas ouvrir de fichiers ou liens suspects :</strong><br>
+        Évitez de cliquer sur des liens dans des messages inconnus ou d’ouvrir des pièces jointes non sollicitées (emails, messageries, réseaux sociaux).
+      </li>
+
+      <li>
+        <strong>Ne pas brancher une clé USB inconnue :</strong><br>
+        Une clé USB trouvée ou prêtée peut contenir un virus. Il est préférable de la scanner avec l’antivirus avant de l’ouvrir.
+      </li>
+    </ul>
+
+    <p>🛡️ <strong>Conseil :</strong> Restez vigilant, et en cas de doute, demandez conseil à un adulte ou à un professionnel.</p>
+    </div>
+
+    <div class="section">
+        <h2>4. Faire des sauvegardes</h2>
+        <p>Une panne, une erreur ou un virus peut effacer vos fichiers. Pour éviter de tout perdre, il est essentiel de faire des sauvegardes régulières.</p>
+
+    <ul>
+      <li>
+        <strong>Sauvegarder régulièrement les documents importants :</strong><br>
+        Pensez à copier vos fichiers importants au moins une fois par semaine, surtout les devoirs, projets, photos ou documents administratifs.
+      </li>
+
+      <li>
+        <strong>Utiliser une clé USB ou un service Cloud :</strong><br>
+        Vous pouvez enregistrer vos fichiers sur une <strong>clé USB</strong>, un <strong>disque dur externe</strong> ou dans le <strong>Cloud</strong> (comme <code>Google Drive</code>, <code>OneDrive</code>, <code>Dropbox</code>).
+      </li>
+
+      <li>
+        <strong>Ne pas enregistrer ses seuls fichiers sur le bureau :</strong><br>
+        En cas de problème système, les fichiers du bureau peuvent être perdus. Il vaut mieux les stocker dans un dossier sauvegardé ou synchronisé avec le Cloud.
+      </li>
+    </ul>
+
+    </div>
+
+    
+
+    <div class="section">
+        <h2>5. Activité pratique en classe</h2>
+        <h3>1. Créer un mot de passe fort sur papier</h3>
+    <p>Composez un mot de passe solide en respectant ces critères : au moins 8 caractères, mélangeant lettres majuscules, minuscules, chiffres et symboles.</p>
+    <button class="show-button" onclick="toggleCorrection('corr1')">Afficher la correction</button>
+    <div class="correction" id="corr1">
+      <p>Exemple : <strong>Ex@mple2025!</strong> ou <strong>Pa$$w0rdFort#1</strong></p>
+      <p>Le mot de passe doit être difficile à deviner mais facile à retenir.</p>
+    </div>
+ 
+
+  <div class="activity">
+    <h3>2. Faire une simulation de sauvegarde</h3>
+    <p>Copiez un fichier (réel ou fictif) vers une clé USB ou dans un dossier nommé "Sauvegarde".</p>
+    <button class="show-button" onclick="toggleCorrection('corr2')">Afficher la correction</button>
+    <div class="correction" id="corr2">
+      <p>Sur l’ordinateur, sélectionnez le fichier, faites un clic droit puis "Copier". Ensuite, ouvrez la clé USB ou le dossier "Sauvegarde", faites un clic droit et "Coller".</p>
+    </div>
+  </div>
+
+  <div class="activity">
+    <h3>3. Repérer des pratiques risquées</h3>
+    <p>À partir d’exemples donnés par l’enseignant (emails suspects, mots de passe faciles, etc.), identifiez ce qui peut être dangereux pour la sécurité.</p>
+    <button class="show-button" onclick="toggleCorrection('corr3')">Afficher la correction</button>
+    <div class="correction" id="corr3">
+      <ul>
+        <li>Ouvrir un email d’inconnu avec pièce jointe suspecte</li>
+        <li>Utiliser un mot de passe trop simple comme "123456"</li>
+        <li>Partager ses mots de passe avec d’autres personnes</li>
+        <li>Ne pas verrouiller son ordinateur en s’absentant</li>
+      </ul>
+    </div>
+  </div>
+    </div>
+
+    
+        <a href="index.html">Composants de l’ordinateur</a><br>
+        <a href="lecon2.html">Le système d’exploitation</a><br>
+        <a href="lecon3.html">Organisation des fichiers</a><br>
+</body>
+</html>
